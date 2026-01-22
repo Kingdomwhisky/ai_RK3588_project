@@ -1,0 +1,5 @@
+/home/alientek/Linux/ai_rk3588_proejct/ppocr_KW1.0/cpp/install/rk3588_linux_aarch64/rknn_PPOCR_CAMERA_demo/./rknn_ppocr_system_demo
+/home/alientek/Linux/ai_rk3588_proejct/ppocr_KW1.0/cpp/install/rk3588_linux_aarch64/rknn_PPOCR_CAMERA_demo/model/ppocrv4_det.rknn
+/home/alientek/Linux/ai_rk3588_proejct/ppocr_KW1.0/cpp/install/rk3588_linux_aarch64/rknn_PPOCR_CAMERA_demo/model/ppocrv4_rec.rknn
+/home/alientek/Linux/ai_rk3588_proejct/ppocr_KW1.0/cpp/install/rk3588_linux_aarch64/rknn_PPOCR_CAMERA_demo/lib/librknnrt.so
+/home/alientek/Linux/ai_rk3588_proejct/ppocr_KW1.0/cpp/install/rk3588_linux_aarch64/rknn_PPOCR_CAMERA_demo/lib/librga.so
