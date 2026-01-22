@@ -38,7 +38,7 @@ int ppocr_Charecter_convert_Commond(char *res_char , int res_score)
         if(play_valid == 0x00)
         {
             play_valid++;
-            if(play_valid >= 65535) play_valid = 0x01;  //Prevent data overflow (KW 2026-01-19)
+            if(play_valid >= 0xF0) play_valid = 0x01;  //Prevent data overflow (KW 2026-01-19)
             printf("Start play music!\r\n");
             return 1;
         }
